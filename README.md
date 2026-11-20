@@ -1,2 +1,2 @@
 # ft_printf
-just a project
+the project

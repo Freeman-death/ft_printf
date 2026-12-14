@@ -19,7 +19,10 @@ SRCS = src/ft_printf.c \
 
 OBJS = $(SRCS:.c=.o)
 
-TEST_SRC = tests/test_ft_printf.c
+TEST_SRCS = tests/test_ft_printf.c \
+	tests/test_helpers.c \
+	tests/test_cases1.c \
+	tests/test_cases2.c
 TEST_BIN = test_ft_printf
 
 all: $(NAME)
@@ -33,8 +36,8 @@ $(NAME): $(OBJS)
 test: $(NAME) $(TEST_BIN)
 	./$(TEST_BIN)
 
-$(TEST_BIN): $(TEST_SRC) $(NAME) ft_printf.h
-	$(CC) $(CFLAGS) $(TEST_SRC) $(NAME) -o $(TEST_BIN)
+$(TEST_BIN): $(TEST_SRCS) $(NAME) ft_printf.h tests/test_helpers.h
+	$(CC) $(CFLAGS) $(TEST_SRCS) $(NAME) -o $(TEST_BIN)
 
 clean:
 	rm -f $(OBJS)

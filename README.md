@@ -127,7 +127,11 @@ exits with a non-zero status if any case fails.
 │   ├── put_uphex.c       # %X helper
 │   └── put_addrs.c       # %p helper
 └── tests/
-    └── test_ft_printf.c  # test program run by `make test`
+    ├── test_ft_printf.c  # main() of the test program
+    ├── test_helpers.c    # output capture and PASS/FAIL reporting
+    ├── test_helpers.h    # shared test declarations
+    ├── test_cases1.c     # %c, %s, %d, %i, %u cases
+    └── test_cases2.c     # %x, %X, %%, %p and mixed cases
 ```
 
 Each function declared in `ft_printf.h` lives in its own file in `src/`,

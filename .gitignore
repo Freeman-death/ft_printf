@@ -29,6 +29,7 @@
 *.dylib
 
 # Executables
+test_ft_printf
 *.exe
 *.out
 *.app

@@ -51,7 +51,6 @@ modules.order
 Module.symvers
 Mkfile.old
 dkms.conf
-subject.md
 agent.md
 IDEA.md
 agnet.md

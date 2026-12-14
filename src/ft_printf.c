@@ -20,7 +20,7 @@ size_t	ft_printf(const char *format, ...)
 		}
 		else if (format[i] == '%' && format[i + 1] != '\0')
 		{
-			out += put_arg(format[i + 1], args);
+			out += put_arg(format[i + 1], &args);
 			i += 2;
 		}
 		else

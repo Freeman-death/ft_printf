@@ -8,7 +8,7 @@
 #include <unistd.h>
 
 size_t	ft_printf(const char *format, ...);
-size_t	put_arg(char token, va_list args);
+size_t	put_arg(char token, va_list *args);
 size_t	ft_putcharfd(unsigned int c, int fd);
 size_t	ft_putnbrfd(long nb, int fd);
 size_t	ft_putstrfd(char *, int fd);
